@@ -11,6 +11,14 @@ import {
 import DownloadIcon      from '@mui/icons-material/Download';
 import EmailOutlinedIcon from '@mui/icons-material/EmailOutlined';
 import useTyping         from '../../hooks/useTyping.js';
+// Download Resume
+
+  const handleDownload = () => {
+    const link = document.createElement("a");
+    link.href = "/public/MUKUL_HOLKAR_Resume_.pdf";
+    link.download = "Mukul_Resume.pdf";
+    link.click();
+  };
 
 // ── Typing phrases ──
 const PHRASES = [
@@ -148,7 +156,7 @@ export default function Hero() {
               <Button
                 variant="contained"
                 startIcon={<DownloadIcon sx={{ fontSize: 16 }} />}
-                onClick={() => alert('Resume download started.')}
+                onClick={handleDownload}
                 sx={{
                   bgcolor: accent,
                   color: '#fff',
